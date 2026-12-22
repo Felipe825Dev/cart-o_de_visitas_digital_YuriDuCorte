@@ -3,7 +3,7 @@
 Um cartão de visitas digital moderno, bonito e totalmente responsivo, criado para apresentar as informações de contato e redes sociais de **Yuri Du Corte** de forma prática e profissional.
 
 Acesso direto ao cartão:  
-**[🔗 Ver o cartão de visitas](https://yuriducorte.netlify.app/)** (substitua pelo link do GitHub Pages ou onde você hospedar)
+**[🔗 Ver o cartão de visitas](https://yuriducorte.netlify.app/)** 
 
 ## ✨ Sobre o projeto
 
